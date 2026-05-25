@@ -1,0 +1,16 @@
+# MATLAB binary data files
+*.mat
+
+# MATLAB autosave files
+*.asv
+
+# macOS metadata
+.DS_Store
+
+# MATLAB compiled MEX files
+*.mex*
+*.mexmaci64
+*.mexw64
+
+# MATLAB temporary files
+*.m~
